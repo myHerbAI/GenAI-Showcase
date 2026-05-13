@@ -1,14 +1,14 @@
 {
     "type": "module",
     "dependencies": {
-      "@langchain/mongodb": "^0.0.4",
-      "@langchain/openai": "^0.2.4",
+      "@langchain/mongodb": "^1.2.0",
+      "@langchain/openai": "^1.4.5",
       "assert": "^2.1.0",
       "axios": "^1.7.2",
       "dotenv": "^16.4.5",
       "fs": "^0.0.1-security",
       "hbase": "^0.6.1",
-      "langchain": "^0.2.10",
+      "langchain": "^1.4.0",
       "mongodb": "^6.8.0",
       "pdf-parse": "^1.1.1",
       "proj4": "^2.11.0",
