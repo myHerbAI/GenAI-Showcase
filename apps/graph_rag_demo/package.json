@@ -4,7 +4,7 @@
       "@langchain/mongodb": "^0.0.4",
       "@langchain/openai": "^0.2.4",
       "assert": "^2.1.0",
-      "axios": "^1.7.2",
+      "axios": "^1.17.0",
       "dotenv": "^16.4.5",
       "fs": "^0.0.1-security",
       "hbase": "^0.6.1",
